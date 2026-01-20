@@ -1,5 +1,25 @@
 /* Soluzione qui */
 
+/* inizio 576px */
+
+@media screen and (min-width: 576px) {
+.social-networks .btn {
+    padding: 18px 26px;
+    border-radius: 26px;
+    font-size: 20px;
+}
+
+.clearfix img {
+    float: left;
+    margin: 0 20px 20px 0;   
+}
+
+/* fine bonus 576px */
+
+/* inizio 768px */
+
+}
+
 @media screen and (min-width: 768px) {
     #topbar {
         justify-content: start;
@@ -14,13 +34,19 @@
         display: block;
     }
 
+    .recipe-name {
+    font-size: 26px;
+    display: flex;
+    gap: 15px;
+}
+
 .quick-notes ul {
     display: flex;
     grid-template-columns: repeat(2,1fr);
 }
 
 .social-networks .btn {
-    padding: 22px 30px;
+    padding: 10px 80px;
     border-radius: 30px;
     font-size: 22px;
 }
@@ -35,10 +61,24 @@
 }
 }
 
+/* fine 768px */
+
+/* inizio 992px */
+
 @media screen and (min-width: 992px) {
     #topbar {
         justify-content: start;
         font-size: 32px;
+    }
+
+    .recipe-video iframe {
+        width: 250%;
+        height: 100%;
+    }
+
+    .recipe-card {
+        display: flex;
+        flex-direction:row;
     }
 
     .quick-notes ul {
@@ -46,8 +86,19 @@
     flex-direction: column;
 }
 
-.recipe-card {
+.recipe-name {
+    font-size: 36px;
     display: flex;
+    gap: 15px;
+}
+
+.social-networks .btn {
+    padding: 0.5rem 8rem;
+}
+ 
+
+.recipe-info {
+  padding-left: 500px;
 }
 
 .social-networks .label {
@@ -56,6 +107,7 @@
 
 address {
     display: flex;
+    flex-direction: column;
     align-items: start;
 }
 
@@ -64,5 +116,9 @@ footer ul {
 }
 
 }
+
+/* fine 992px */
+
+
     
    
