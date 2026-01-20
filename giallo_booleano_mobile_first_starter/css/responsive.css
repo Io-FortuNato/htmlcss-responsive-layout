@@ -34,5 +34,35 @@
     margin: 0 20px 20px 0;    
 }
 }
+
+@media screen and (min-width: 992px) {
+    #topbar {
+        justify-content: start;
+        font-size: 32px;
+    }
+
+    .quick-notes ul {
+    display: flex;
+    flex-direction: column;
+}
+
+.recipe-card {
+    display: flex;
+}
+
+.social-networks .label {
+    display: block;
+}
+
+address {
+    display: flex;
+    align-items: start;
+}
+
+footer ul {
+    justify-content: end;
+}
+
+}
     
    
